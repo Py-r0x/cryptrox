@@ -1,5 +1,3 @@
-# cryptrox
-🔐 Zero-dependency Go CLI for smart hash detection, wordlist cracking, Base64 utilities, and PBKDF2-backed authenticated encryption.
 # 🔐 CryptRox
 
 ![Go](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat&logo=go&logoColor=white)
